@@ -1,5 +1,6 @@
 {
   "name": "maestro-by-rant",
+  "displayName": "Maestro by Rant",
   "version": "0.4.2",
   "description": "Postopki za konektor Maestro (javni slovenski in evropski pravni in podatkovni viri): pravna vprašanja in sodna praksa, sodni in upravni postopki, davki in računovodstvo z obrazci za eDavke, pregled podjetja, listine, postopki pri organih, statistika ter razpisi in predpisi za javno upravo. / Workflows for the Maestro connector: Slovenian and EU law, tax, company checks and public procedures.",
   "author": {
@@ -28,5 +29,9 @@
     "predlog zakona"
   ],
   "privacyPolicyUrl": "https://rantnalozbe.si/maestro/varstvo",
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/markorant-tech/maestro-plugin",
+  "documentationUrl": "https://rantnalozbe.si/maestro/priklop",
+  "supportUrl": "mailto:maestro@rantnalozbe.si",
+  "termsOfServiceUrl": "https://rantnalozbe.si/maestro/pogoji"
 }
