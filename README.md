@@ -35,6 +35,7 @@ This plugin bundles the Maestro connector (https://maestro.rantnalozbe.si/mcp) w
 
 ## Spremembe
 
+- 0.4.4 (28. 11. 2026): ikona basovski ključ (logotip Maestra, enako kot pri vtičniku za ChatGPT).
 - 0.4.3 (28. 11. 2026): izjava, da odgovori niso pravni ali davčni nasvet, v README, opisu vtičnika in v postopkih za pravna vprašanja, sodne in upravne postopke, davke in računovodstvo ter listine.
 - 0.4.0 (28. 11. 2026): povezava na konektor (`.mcp.json`), avtor RANT NALOŽBE, d.o.o., angleški opis, ravnanje z orodji zunaj paketa, brez sklicev na notranje vtičnike.
 - 0.4.2 (28. 11. 2026): ime vtičnika maestro-by-rant (ime »maestro« je v imeniku zasedeno), ikona, obvestilo o varstvu podatkov, opisi postopkov v narekovajih.
