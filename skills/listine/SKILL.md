@@ -24,4 +24,4 @@ Listino pripravi šele, ko so pogoji preverjeni in podatki zbrani. Po pripravi v
 
 ## 4. Oblika
 
-Kadar zbiraš podatke, uporabi oštevilčen seznam z doslednim oštevilčenjem in kratkimi skupinskimi naslovi. Po pripravi listine odgovori v tekočem besedilu brez ponavljanja vsebine listine.
+Kadar zbiraš podatke, uporabi oštevilčen seznam z doslednim oštevilčenjem in kratkimi skupinskimi naslovi. Po pripravi listine odgovori v tekočem besedilu brez ponavljanja vsebine listine in povej, da je listina osnutek na podlagi javnih virov, ne pravni nasvet, ter da jo je pred uporabo treba pregledati glede na okoliščine primera.

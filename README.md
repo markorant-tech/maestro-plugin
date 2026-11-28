@@ -19,6 +19,10 @@ Znanje o virih (katera orodja obstajajo, kaj vsebujejo, kako se navaja vir, znan
 | `podatki-in-statistika` | statistični in makroekonomski podatki, primerjave, napovedi |
 | `javna-uprava` | javni razpis ali javni poziv za dodelitev proračunskih sredstev (pred objavo in po prejemu vlog), predlog zakona ali novele z nomotehničnim pregledom |
 
+## Ni strokovni nasvet
+
+Maestro daje splošne informacije na podlagi javnih virov in pripravlja osnutke. Odgovori niso pravni, davčni, računovodski ali drug strokovni nasvet in ne nadomeščajo odvetnika, davčnega svetovalca ali računovodje, ki pozna okoliščine posameznega primera. Za odločitve, ki jih uporabnik sprejme na podlagi odgovorov, odgovarja sam. Postopki zato vsak pravni, davčni in računovodski odgovor ter vsako listino sklenejo s tem opozorilom.
+
 ## Zahteve
 
 Naročnina na Maestro. Orodja, ki jih uporabnikov paket ne vključuje, postopki preskočijo in to povedo. Za tuje pravo po želji še konektor Legal Data Hunter.
@@ -27,8 +31,11 @@ Naročnina na Maestro. Orodja, ki jih uporabnikov paket ne vključuje, postopki 
 
 This plugin bundles the Maestro connector (https://maestro.rantnalozbe.si/mcp) with eight workflows (skills) that tell Claude how to use it well: Slovenian and EU legal questions with case law, court and administrative procedures, tax and accounting with eTax (eDavki) filings, company checks, legal documents, procedures at public authorities, statistics, and public calls and draft legislation for the public sector. The workflows are in Slovenian, the language of the sources; Claude answers in the user's language. A Maestro subscription is required (https://rantnalozbe.si/maestro/paketi). Provided by RANT NALOŽBE, d.o.o., Slovenia; support: maestro@rantnalozbe.si.
 
+**Not professional advice.** Maestro provides general information based on public sources and prepares drafts. Its output is not legal, tax, accounting or other professional advice and does not replace a lawyer, tax adviser or accountant who knows the facts of a particular case. The legal, tax and accounting workflows and the document workflow end every answer with this statement.
+
 ## Spremembe
 
+- 0.4.3 (28. 11. 2026): izjava, da odgovori niso pravni ali davčni nasvet, v README, opisu vtičnika in v postopkih za pravna vprašanja, sodne in upravne postopke, davke in računovodstvo ter listine.
 - 0.4.0 (28. 11. 2026): povezava na konektor (`.mcp.json`), avtor RANT NALOŽBE, d.o.o., angleški opis, ravnanje z orodji zunaj paketa, brez sklicev na notranje vtičnike.
 - 0.4.2 (28. 11. 2026): ime vtičnika maestro-by-rant (ime »maestro« je v imeniku zasedeno), ikona, obvestilo o varstvu podatkov, opisi postopkov v narekovajih.
 - 0.4.1 (28. 11. 2026): krajši opis vtičnika (imenik dovoli največ 500 znakov).
