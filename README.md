@@ -30,4 +30,5 @@ This plugin bundles the Maestro connector (https://maestro.rantnalozbe.si/mcp) w
 ## Spremembe
 
 - 0.4.0 (28. 11. 2026): povezava na konektor (`.mcp.json`), avtor RANT NALOŽBE, d.o.o., angleški opis, ravnanje z orodji zunaj paketa, brez sklicev na notranje vtičnike.
+- 0.4.2 (28. 11. 2026): ime vtičnika maestro-by-rant (ime »maestro« je v imeniku zasedeno), ikona, obvestilo o varstvu podatkov, opisi postopkov v narekovajih.
 - 0.4.1 (28. 11. 2026): krajši opis vtičnika (imenik dovoli največ 500 znakov).

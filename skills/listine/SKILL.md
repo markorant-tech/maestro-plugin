@@ -1,6 +1,6 @@
 ---
 name: listine
-description: Postopek za pripravo listin s konektorjem Maestro – izvršnica, pogodba o zaposlitvi, listine ob prenehanju pogodbe o zaposlitvi (opozorilo, zagovor, redna in izredna odpoved, sporazum), pogodba za začasno delo upokojenca – s preverjanjem zakonskih pogojev pred pripravo. Uporabi, kadar uporabnik reče »pripravi izvršnico«, »pripravi pogodbo o zaposlitvi«, »želim odpovedati pogodbo delavcu«, »pisno opozorilo«, »vabilo na zagovor«, »sporazumna prekinitev«, »zaposliti upokojenca«. Za vloge sodiščem in organom (tožba, ugovor, pritožba, predlog za izvršbo) je skill sodni-in-upravni-postopki, za davčne obrazce davki-in-racunovodstvo.
+description: "Postopek za pripravo listin s konektorjem Maestro – izvršnica, pogodba o zaposlitvi, listine ob prenehanju pogodbe o zaposlitvi (opozorilo, zagovor, redna in izredna odpoved, sporazum), pogodba za začasno delo upokojenca – s preverjanjem zakonskih pogojev pred pripravo. Uporabi, kadar uporabnik reče »pripravi izvršnico«, »pripravi pogodbo o zaposlitvi«, »želim odpovedati pogodbo delavcu«, »pisno opozorilo«, »vabilo na zagovor«, »sporazumna prekinitev«, »zaposliti upokojenca«. Za vloge sodiščem in organom (tožba, ugovor, pritožba, predlog za izvršbo) je skill sodni-in-upravni-postopki, za davčne obrazce davki-in-racunovodstvo."
 ---
 
 # Listine

@@ -1,6 +1,6 @@
 ---
 name: pravna-vprasanja
-description: Postopek za odgovor na pravno vprašanje po slovenskem pravu in pravu EU s konektorjem Maestro – veljavni člen s posegi drugih zakonov, sodna praksa, umeščena v čas, Ustavno sodišče, strokovni članki – in za pravno presojo priložene pogodbe, vloge ali drugega dokumenta. Uporabi, kadar uporabnik vpraša »kaj določa zakon«, »ali je dovoljeno«, »kakšna je sodna praksa«, »je to zakonito«, »kdo je odgovoren«, »kakšen je rok«, »preglej to pogodbo ali tožbo« ali drugače sprašuje, kaj velja po pravu. Za prejeto sodno ali upravno pisanje, roke za pravna sredstva, takse in pripravo vlog je skill sodni-in-upravni-postopki.
+description: "Postopek za odgovor na pravno vprašanje po slovenskem pravu in pravu EU s konektorjem Maestro – veljavni člen s posegi drugih zakonov, sodna praksa, umeščena v čas, Ustavno sodišče, strokovni članki – in za pravno presojo priložene pogodbe, vloge ali drugega dokumenta. Uporabi, kadar uporabnik vpraša »kaj določa zakon«, »ali je dovoljeno«, »kakšna je sodna praksa«, »je to zakonito«, »kdo je odgovoren«, »kakšen je rok«, »preglej to pogodbo ali tožbo« ali drugače sprašuje, kaj velja po pravu. Za prejeto sodno ali upravno pisanje, roke za pravna sredstva, takse in pripravo vlog je skill sodni-in-upravni-postopki."
 ---
 
 # Pravna vprašanja

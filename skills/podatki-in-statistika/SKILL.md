@@ -1,6 +1,6 @@
 ---
 name: podatki-in-statistika
-description: Postopek za statistične in makroekonomske podatke s konektorjem Maestro (SURS, Banka Slovenije, Eurostat, ECB, UMAR, AJPES, cene nepremičnin) – izbira vira, izračuni, primerjave in navajanje. Uporabi, kadar uporabnik vpraša »kolikšna je inflacija«, »povprečna plača«, »rast BDP«, »obrestne mere«, »primerjaj Slovenijo z EU«, »kakšna je napoved UMAR«, »koliko podjetij ima blokiran račun«, »cene stanovanj v …« ali prosi za časovno vrsto ali grafikon.
+description: "Postopek za statistične in makroekonomske podatke s konektorjem Maestro (SURS, Banka Slovenije, Eurostat, ECB, UMAR, AJPES, cene nepremičnin) – izbira vira, izračuni, primerjave in navajanje. Uporabi, kadar uporabnik vpraša »kolikšna je inflacija«, »povprečna plača«, »rast BDP«, »obrestne mere«, »primerjaj Slovenijo z EU«, »kakšna je napoved UMAR«, »koliko podjetij ima blokiran račun«, »cene stanovanj v …« ali prosi za časovno vrsto ali grafikon."
 ---
 
 # Podatki in statistika
