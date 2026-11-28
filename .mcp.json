@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "maestro": {
+    "maestro-by-rant": {
       "type": "http",
       "url": "https://maestro.rantnalozbe.si/mcp"
     }
