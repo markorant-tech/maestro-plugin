@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "maestro": {
+      "type": "http",
+      "url": "https://maestro.rantnalozbe.si/mcp"
+    }
+  }
+}
