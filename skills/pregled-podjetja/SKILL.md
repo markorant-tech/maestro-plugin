@@ -1,6 +1,6 @@
 ---
 name: pregled-podjetja
-description: "Postopek za javni pregled poslovnega subjekta (d.o.o., d.d., s.p., zavod) s konektorjem Maestro – identiteta, davčni status, insolvenčni in sodni postopki, nepremičnine, letna poročila, javna sredstva in javna naročila, po potrebi sankcijski seznam EU, LEI in dovoljenje nadzornika – s strnjenim poročilom, za kontaktne podatke, ki jih subjekt sam objavi na svoji spletni strani, ter za razširjeni pregled stranke (KYC): spletni odtis družbe in oseb z vlogo pri njej, zgodovina iz izpiska, druge družbe istih oseb. Uporabi, kadar uporabnik reče »preveri podjetje«, »pregled stranke«, »KYC«, »background check«, »kdo stoji za družbo«, »spletni odtis«, »kdo je ta družba«, »ali je partner zanesljiv«, »ali je na sankcijskem seznamu«, »ali ima dovoljenje«, »ali je v stečaju«, »koliko nepremičnin ima«, »kakšno je zadnje letno poročilo«, »kakšen je njihov e-naslov ali račun«, »kdo je direktor«, ali priloži izpisek iz sodnega registra, zemljiške knjige, RZPP ali eRTR."
+description: "Postopek za javni pregled poslovnega subjekta (d.o.o., d.d., s.p., zavod; tudi hrvaškega po OIB) s konektorjem Maestro – identiteta, davčni status, insolvenčni in sodni postopki, listine sodnega registra in objave po ZGD-1, nepremičnine, letna poročila, javna sredstva in naročila, po potrebi sankcijski seznam EU, LEI in dovoljenje nadzornika – s strnjenim poročilom, za kontaktne podatke s spletne strani subjekta, ter za razširjeni pregled stranke (KYC): spletni odtis družbe in njenih oseb, zgodovina iz izpiska, druge družbe istih oseb. Uporabi, kadar uporabnik reče »preveri podjetje«, »pregled stranke«, »KYC«, »kdo stoji za družbo«, »spletni odtis«, »kdo je ta družba«, »družbena pogodba«, »sklic skupščine«, »likvidacija«, »hrvaško podjetje«, »ali je partner zanesljiv«, »ali je na sankcijskem seznamu«, »ali ima dovoljenje«, »ali je v stečaju«, »nepremičnine«, »zadnje letno poročilo«, »njihov e-naslov ali račun«, »kdo je direktor«, ali priloži izpisek iz sodnega registra, zemljiške knjige, RZPP ali eRTR."
 ---
 
 # Pregled podjetja
@@ -14,7 +14,7 @@ Subjekt najprej nedvoumno določi z matično številko. Kadar ime ustreza več s
 ## 2. Zaporedje pregleda
 
 Pregled opravi v tem zaporedju in pri vsakem koraku zapiši datum stanja vira:
-1. poslovni register (oblika, sedež, datum vpisa);
+1. poslovni register (oblika, sedež, datum vpisa), po potrebi listine sodnega registra (družbena pogodba ali statut, sklepi o imenovanju) in objave po ZGD-1 (skupščine, statusna preoblikovanja, likvidacija);
 2. davčni register (zavezanec za DDV in od kdaj, dejavnost, seznami neplačnikov in nepredlagateljev, preklici identifikacije);
 3. insolvenčni postopki (pri odprtem ali končanem postopku še zadnja poročila upravitelja: stanje mase, terjatve, predvideni delež poplačila upnikov);
 4. sodni naroki, kjer subjekt nastopa kot stranka;
@@ -23,7 +23,7 @@ Pregled opravi v tem zaporedju in pri vsakem koraku zapiši datum stanja vira:
 7. po potrebi prejemki iz javnih sredstev in javna naročila;
 8. kadar pregled služi pregledu stranke ali gre za tujega partnerja oziroma družbo z lastniki iz tretjih držav: sankcijski seznam EU za družbo (zadetek po imenu ni dokaz istovetnosti; povej, s čim si ga potrdil ali izključil).
 
-Tujo družbo, ki je v slovenskih registrih ni, določi z identifikatorjem LEI (registrska številka, sedež, matična družba) in povej, da so nadaljnji podatki le iz registra njene države. Pri ponudniku naložbenih storitev ali upravljavcu skladov iz EU preveri še dovoljenje v registru evropskega nadzornika in storitve, za katere velja; banke in zavarovalnice preveri uporabnik pri pristojnem nadzorniku.
+Tujo družbo, ki je v slovenskih registrih ni, določi z identifikatorjem LEI (registrska številka, sedež, matična družba) in povej, da so nadaljnji podatki le iz registra njene države. Pri hrvaški družbi vzemi podatke iz hrvaškega sodnega registra po OIB in preveri še objave v stečajnih postopkih na e-Oglasni ploči; pri najdeni zadevi (opravilna številka in sodišče) preveri njeno stanje v e-Predmetu (odločba, pravnomočnost, naroki). Povzemi, kar piše v viru, hrvaškega prava pa ne razlagaj. Pri ponudniku naložbenih storitev ali upravljavcu skladov iz EU preveri še dovoljenje v registru evropskega nadzornika in storitve, za katere velja; banke in zavarovalnice preveri uporabnik pri pristojnem nadzorniku.
 
 Kadar uporabnik vpraša le po enem delu, opravi samo tega, na koncu pa ponudi preostale korake v enem stavku.
 

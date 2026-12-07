@@ -35,8 +35,13 @@ This plugin bundles the Maestro connector (https://maestro.rantnalozbe.si/mcp) w
 
 ## Spremembe
 
+- 0.6.1 (7. 12. 2026): paket za ChatGPT vzame skilla sodni-in-upravni-postopki in pravna-vprasanja iz mape `chatgpt/skills` (brez določanja pravnega sredstva in roka v uporabnikovi zadevi; napotek na pravni pouk v pisanju, veljavni člen in odvetnika); dolgi opis brez »legislative observatory« in z izjavo, da Maestro ne daje pravnega nasveta. Paket zgradi `scripts/chatgpt_paket.sh`.
+- 0.6.0 (7. 12. 2026): skill davki-in-racunovodstvo opisuje en pripomoček za vse obrazce eDavki (z izračunom, kjer ga obrazec ima) in Pravni letopis ter Notarski vestnik med strokovnimi viri (pravna-vprasanja); paket za ChatGPT z opombami k ponovni oddaji (brez orodja pravno_sredstvo_doloci, združena orodja, hrvaški viri).
+- 0.5.2 (29. 11. 2026): skilla pregled-podjetja in sodni-in-upravni-postopki napotita na stanje zadeve pred hrvaškim sodiščem (e-Predmet).
+- 0.5.1 (29. 11. 2026): skill sodni-in-upravni-postopki zajema kazenski postopek (napoved pritožbe, pritožba, kaznovalni nalog, pripor); skill pregled-podjetja zajema listine sodnega registra, objave po ZGD-1 ter hrvaške subjekte (sodni register in stečajne objave po OIB).
+- 0.5.0 (28. 11. 2026): manifest za ChatGPT (`.codex-plugin/plugin.json`, predstavitev, začetni pozivi, barva znamke) in logotip `assets/logo.png` (basovski ključ RANT NALOŽBE, enako kot ikona konektorja v imeniku Claude); kategorija Business & Operations, opisi zmožnosti, opis brez omembe naročnine (smernice OpenAI).
 - 0.4.4 (28. 11. 2026): ikona basovski ključ (logotip Maestra, enako kot pri vtičniku za ChatGPT).
 - 0.4.3 (28. 11. 2026): izjava, da odgovori niso pravni ali davčni nasvet, v README, opisu vtičnika in v postopkih za pravna vprašanja, sodne in upravne postopke, davke in računovodstvo ter listine.
-- 0.4.0 (28. 11. 2026): povezava na konektor (`.mcp.json`), avtor RANT NALOŽBE, d.o.o., angleški opis, ravnanje z orodji zunaj paketa, brez sklicev na notranje vtičnike.
 - 0.4.2 (28. 11. 2026): ime vtičnika maestro-by-rant (ime »maestro« je v imeniku zasedeno), ikona, obvestilo o varstvu podatkov, opisi postopkov v narekovajih.
 - 0.4.1 (28. 11. 2026): krajši opis vtičnika (imenik dovoli največ 500 znakov).
+- 0.4.0 (28. 11. 2026): povezava na konektor (`.mcp.json`), avtor RANT NALOŽBE, d.o.o., angleški opis, ravnanje z orodji zunaj paketa, brez sklicev na notranje vtičnike.
