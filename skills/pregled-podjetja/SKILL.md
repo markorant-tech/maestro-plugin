@@ -9,7 +9,7 @@ Ta skill določa zaporedje, obseg in obliko poročila. Katera orodja uporabiti, 
 
 ## 1. Identiteta
 
-Subjekt najprej nedvoumno določi z matično številko. Kadar ime ustreza več subjektom, pokaži možnosti in vprašaj, preden nadaljuješ.
+Subjekt najprej nedvoumno določi z matično številko. Kadar ime ustreza več subjektom, pokaži možnosti in vprašaj, preden nadaljuješ. Kdor piše v hrvaščini ali navede hrvaško pravno obliko (npr. j.d.o.o. ali d.o.o. s sedežem na Hrvaškem), subjekt najprej išči v hrvaškem sodnem registru (`hr_iskanje` z `vir=subjekt`, po OIB ali nazivu) in odgovori v hrvaščini; kdor piše v slovenščini, najprej v slovenskem poslovnem registru. Kadar ni jasno, v kateri državi je subjekt, povej, kje si ga našel.
 
 ## 2. Zaporedje pregleda
 

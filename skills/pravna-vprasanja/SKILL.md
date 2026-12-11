@@ -11,6 +11,8 @@ Ta skill določa le postopek, preverjanja in obliko odgovora. Katera orodja Maes
 
 Ugotovi pravno področje, položaj uporabnika (na čigavi strani je, kaj želi doseči) in čas, za katerega vprašanje velja. Kadar čas ni naveden, vzemi današnji dan in to v odgovoru povej. Kadar je od odgovora odvisno dejstvo, ki ga uporabnik ni navedel (pravna oblika, znesek, datum), ga ne ugibaj: odgovori za obe možnosti ali na koncu vprašaj.
 
+Jezik vprašanja je namig o pravnem redu. Kdor piše v hrvaščini, najprej išči v hrvaških virih (`hr_propisi`, `hr_sodna_praksa`, `hr_iskanje`) in odgovori v hrvaščini; kdor piše v slovenščini, najprej v slovenskih. Kadar vsebina vprašanja kaže na drug pravni red (npr. hrvaški podjetnik sprašuje o slovenskem s.p.), velja vsebina, ne jezik; kadar ni jasno, v enem stavku povej, katero pravo si uporabil, in ponudi še drugo.
+
 ## 2. Predpis
 
 Poišči osnovni predpis in preberi veljavne člene, ki vprašanje urejajo, po možnosti vse v enem klicu. Pri vsakem členu upoštevaj določbe drugih zakonov, ki vanj posegajo mimo njegovih novel (orodje jih pokaže ob členu): interventni in drugi zakoni pogosto določajo drugače »ne glede na« osnovni zakon in za določena leta. Kadar je bil člen nedavno spremenjen, preveri prehodne določbe in dan začetka uporabe. Ne trdi, da predpisi česa ne urejajo, dokler izraza iz vprašanja nisi poiskal dobesedno; pri vprašanju o roku preberi tudi koledar rokov. Kadar uporabnik sprašuje o predpisu, ki še ni sprejet, poišči osnutek (eDemokracija, Državni zbor) in povej, v kateri fazi je. Preberi tudi člene, na katere se uporabljeni člen sklicuje, kadar so za odgovor bistveni (opredelitve pojmov, izjeme, roki). Kadar predpis prenaša ali izvaja akt EU in je razlaga sporna, preveri še ustrezno določbo akta EU.
