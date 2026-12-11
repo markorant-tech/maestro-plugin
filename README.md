@@ -35,6 +35,7 @@ This plugin bundles the Maestro connector (https://maestro.rantnalozbe.si/mcp) w
 
 ## Spremembe
 
+- 0.6.4 (11. 12. 2026, Claude): jezik vprašanja kot namig o pravnem redu – v hrvaščini najprej hrvaški viri in odgovor v hrvaščini, v slovenščini slovenski za vse vrste virov (navodila strežnika; skilli pravna-vprasanja, pregled-podjetja, sodni-in-upravni-postopki, podatki-in-statistika; različici za ChatGPT).
 - 0.6.3 (8. 12. 2026, Claude): oznake namesto osebnih podatkov ([Oseba A], [PODJETJE 1] …) v skillih pravna-vprasanja, listine in sodni-in-upravni-postopki: pomočnik jih ne razrešuje, ne vpisuje v iskanja in jih nespremenjene prenese v listine.
 - 0.6.2 (8. 12. 2026, Claude): skill pravna-vprasanja predstavi sodno prakso kot pregled gradiva (prevladujoče stališče, ključne odločbe z oznako in razlogom, zakaj so pomembne) in uporablja povzetek iskanja (razporeditev po sodiščih in obdobjih, pomembnejše odločbe). Različica za ChatGPT se posodobi ob naslednji oddaji.
 - 0.6.1 (7. 12. 2026): paket za ChatGPT vzame skilla sodni-in-upravni-postopki in pravna-vprasanja iz mape `chatgpt/skills` (brez določanja pravnega sredstva in roka v uporabnikovi zadevi; napotek na pravni pouk v pisanju, veljavni člen in odvetnika); dolgi opis brez »legislative observatory« in z izjavo, da Maestro ne daje pravnega nasveta. Paket zgradi `scripts/chatgpt_paket.sh`.
